@@ -21,6 +21,8 @@ Each buy followed by a sell is treated as one completed trade.
 - **Symbol:** RELIANCE.NS
 - **Timeframe:** Daily
 - **Testing Period:** 29 August 2025 – 28 August 2026
+  
+RELIANCE | 1 | 0% | Do not trade yet
 
 ## Results
 
